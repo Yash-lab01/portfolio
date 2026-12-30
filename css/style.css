@@ -713,7 +713,7 @@ img {
 
 /* ============================================
    FLAGSHIP SPOTLIGHT SHOWCASES
-   (Asymmetric 2-column deep dives)
+   (2-column: Narrative + Architecture Blueprint)
    ============================================ */
 .flagship-section {
   padding: var(--section-padding);
@@ -727,37 +727,209 @@ img {
   overflow: hidden;
   margin-bottom: 40px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1.12fr 0.88fr;
+  align-items: stretch;
+  transition: border-color var(--transition-fast);
 }
 
-.flagship-showcase.reverse {
-  grid-template-columns: 1fr 1fr;
+.flagship-showcase:hover {
+  border-color: var(--border-light);
 }
 
-.flagship-preview {
-  background: var(--bg-surface-elevated);
-  border-right: 1px solid var(--border);
+/* Right-side Blueprint / Pipeline Diagram Panel */
+.flagship-diagram-panel {
+  background: var(--bg-canvas);
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+.diagram-chrome {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 16px;
+  background: var(--bg-surface-elevated);
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.diagram-title {
+  color: var(--text-secondary);
+  white-space: nowrap;
   overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.diagram-status {
+  color: #34d399;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.diagram-canvas {
+  padding: 22px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image:
+    radial-gradient(rgba(56, 189, 248, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.flow-stack {
+  display: flex;
+  flex-direction: column;
+}
+
+.flow-node {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-btn);
+  padding: 11px 14px;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.flow-node:hover {
+  border-color: var(--accent-blueprint);
+  transform: translateX(2px);
+}
+
+.flow-node-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.flow-step {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-bright);
+  letter-spacing: 0.6px;
+}
+
+.flow-chip {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  padding: 2px 7px;
+  border-radius: var(--radius-tag);
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.flow-chip.amber {
+  color: var(--accent);
+  background: var(--accent-subtle);
+  border-color: var(--accent-border);
+}
+
+.flow-chip.cyan {
+  color: var(--accent-blueprint);
+  background: var(--accent-blueprint-subtle);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.flow-chip.emerald {
+  color: #34d399;
+  background: var(--accent-emerald-subtle);
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.flow-node-desc {
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.flow-connector {
+  height: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   position: relative;
 }
 
-.flagship-showcase.reverse .flagship-preview {
-  border-right: none;
-  border-left: 1px solid var(--border);
-}
-
-.flagship-preview img {
-  width: 100%;
+.flow-connector span {
+  width: 1px;
   height: 100%;
-  object-fit: cover;
-  transition: transform var(--transition-smooth);
+  background: var(--border-active);
+  position: relative;
 }
 
-.flagship-preview:hover img {
-  transform: scale(1.02);
+.flow-connector span::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  border-right: 1px solid var(--accent-blueprint);
+  border-bottom: 1px solid var(--accent-blueprint);
+  transform: translate(-50%, 1px) rotate(45deg);
+}
+
+.flow-persistence {
+  margin-top: 14px;
+  padding: 9px 12px;
+  border: 1px dashed var(--border-light);
+  border-radius: var(--radius-tag);
+  background: rgba(14, 21, 38, 0.75);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.flow-persistence code {
+  color: var(--accent-blueprint);
+  font-family: var(--font-mono);
+}
+
+.flow-persistence-tag {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  color: var(--accent);
+  padding: 1px 6px;
+  background: var(--accent-subtle);
+  border: 1px solid var(--accent-border);
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.diagram-footer {
+  padding: 10px 16px;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.diagram-footer a {
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.diagram-footer a:hover {
+  text-decoration: underline;
 }
 
 .flagship-body {
@@ -1163,16 +1335,13 @@ img {
     gap: 36px;
   }
 
-  .flagship-showcase,
-  .flagship-showcase.reverse {
+  .flagship-showcase {
     grid-template-columns: 1fr;
   }
 
-  .flagship-preview,
-  .flagship-showcase.reverse .flagship-preview {
-    border: none;
-    border-bottom: 1px solid var(--border);
-    height: 280px;
+  .flagship-diagram-panel {
+    border-left: none;
+    border-top: 1px solid var(--border);
   }
 
   .philosophy-grid {

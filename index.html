@@ -10,7 +10,7 @@
   <meta property="og:title" content="Yash Bhawar — AI/ML Engineer & Systems Builder">
   <meta property="og:description" content="Deterministic multi-agent graphs, offline-first LLM pipelines, and analytical data systems.">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="css/style.css?v=3.0">
+  <link rel="stylesheet" href="css/style.css?v=3.1">
 </head>
 
 <body>
@@ -254,9 +254,6 @@ hidden_gem_score = clamp(
 
       <!-- Flagship 1: WanderAI -->
       <div class="flagship-showcase">
-        <div class="flagship-preview">
-          <img src="assets/project_images/travel_assistant/1.png" alt="WanderAI Nocturnal Voyager Landing Studio">
-        </div>
         <div class="flagship-body">
           <span class="flagship-badge">FLAGSHIP SYSTEM 01 · MULTI-AGENT STATE MACHINE</span>
           <h3 class="flagship-title">WanderAI — AI Travel Planner</h3>
@@ -295,10 +292,67 @@ hidden_gem_score = clamp(
             <a href="https://github.com/Yash-lab01/AI-Travel-Assistant" target="_blank" rel="noopener" class="btn btn-secondary">Source Code ↗</a>
           </div>
         </div>
+
+        <div class="flagship-diagram-panel">
+          <div class="diagram-chrome">
+            <div class="inspector-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="diagram-title">GRAPH: wanderai_state_machine</span>
+            <span class="diagram-status">● 4 AGENTS</span>
+          </div>
+          <div class="diagram-canvas">
+            <div class="flow-stack">
+              <div class="flow-node">
+                <div class="flow-node-head">
+                  <span class="flow-step">01 · INTAKE</span>
+                  <span class="flow-chip">Gemini 3.5 Flash</span>
+                </div>
+                <p class="flow-node-desc">Detects brief prompts and emits dynamic preference chips (vibe, diet, pace).</p>
+              </div>
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+
+              <div class="flow-node">
+                <div class="flow-node-head">
+                  <span class="flow-step">02 · RANKER</span>
+                  <span class="flow-chip amber">VADER + Tavily</span>
+                </div>
+                <p class="flow-node-desc">Log-normalized hidden gem score across Reddit sentiment and Google Places volume.</p>
+              </div>
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+
+              <div class="flow-node">
+                <div class="flow-node-head">
+                  <span class="flow-step">03 · PLANNER</span>
+                  <span class="flow-chip cyan">K-means++</span>
+                </div>
+                <p class="flow-node-desc">Daily spatial POI clusters, Open-Meteo weather, and 4-tier Wiki photo cascade.</p>
+              </div>
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+
+              <div class="flow-node">
+                <div class="flow-node-head">
+                  <span class="flow-step">04 · EDITOR</span>
+                  <span class="flow-chip emerald">Live Patching</span>
+                </div>
+                <p class="flow-node-desc">Multi-turn edits (swap, remove, adjust pace) with drag-and-drop transit recalc.</p>
+              </div>
+            </div>
+
+            <div class="flow-persistence">
+              <span class="flow-persistence-tag">STATE</span>
+              <span>SQLite <code>checkpoints.db</code> · LoRA Llama 3.2 narration</span>
+            </div>
+          </div>
+          <div class="diagram-footer">
+            <span>Outputs: Playwright PDF · RFC 5545 .ics</span>
+            <a href="projects/ai-travel-assistant.html">View Screenshots →</a>
+          </div>
+        </div>
       </div>
 
       <!-- Flagship 2: AI Research OS -->
-      <div class="flagship-showcase reverse">
+      <div class="flagship-showcase">
         <div class="flagship-body">
           <span class="flagship-badge">FLAGSHIP SYSTEM 02 · LOCAL-FIRST RAG SYSTEM</span>
           <h3 class="flagship-title">AI Research OS</h3>
@@ -336,8 +390,62 @@ hidden_gem_score = clamp(
             <a href="https://github.com/Yash-lab01/Autonomous-Research-Assistant" target="_blank" rel="noopener" class="btn btn-secondary">Source Code ↗</a>
           </div>
         </div>
-        <div class="flagship-preview">
-          <img src="assets/project_images/ai%20research%20assistant/1.png" alt="AI Research OS Paper Hub Interface">
+
+        <div class="flagship-diagram-panel">
+          <div class="diagram-chrome">
+            <div class="inspector-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="diagram-title">PIPELINE: research_os_rag</span>
+            <span class="diagram-status">● HYBRID LLM</span>
+          </div>
+          <div class="diagram-canvas">
+            <div class="flow-stack">
+              <div class="flow-node">
+                <div class="flow-node-head">
+                  <span class="flow-step">01 · DISCOVERY</span>
+                  <span class="flow-chip">arXiv API</span>
+                </div>
+                <p class="flow-node-desc">Relevance/date preprint search with batch queue and duplicate prevention.</p>
+              </div>
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+
+              <div class="flow-node">
+                <div class="flow-node-head">
+                  <span class="flow-step">02 · PARSER</span>
+                  <span class="flow-chip amber">Docling + VLM</span>
+                </div>
+                <p class="flow-node-desc">Extracts [MATH] and [TABLE] blocks; captions figures via local qwen2.5vl:3b.</p>
+              </div>
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+
+              <div class="flow-node">
+                <div class="flow-node-head">
+                  <span class="flow-step">03 · RETRIEVAL</span>
+                  <span class="flow-chip cyan">Qdrant</span>
+                </div>
+                <p class="flow-node-desc">Dense vector indexing with exact paragraph-level source citation anchors.</p>
+              </div>
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+
+              <div class="flow-node">
+                <div class="flow-node-head">
+                  <span class="flow-step">04 · SYNTHESIS</span>
+                  <span class="flow-chip emerald">Dual Router</span>
+                </div>
+                <p class="flow-node-desc">Groq llama-3.3-70b for live chat, Ollama qwen2.5:7b bulk failover.</p>
+              </div>
+            </div>
+
+            <div class="flow-persistence">
+              <span class="flow-persistence-tag">STREAM</span>
+              <span>SSE step logs · Survey matrices · BibTeX/APA</span>
+            </div>
+          </div>
+          <div class="diagram-footer">
+            <span>4-Agent: Planner · Search · Reading · Writing</span>
+            <a href="projects/ai-research-agent.html">View Screenshots →</a>
+          </div>
         </div>
       </div>
 
