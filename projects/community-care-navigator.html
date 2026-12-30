@@ -7,27 +7,36 @@
   <title>Community Care Navigator — Google GenAI Hackathon — Yash Bhawar</title>
   <meta name="description"
     content="An AI-powered Decision Intelligence Platform built for Google GenAI Hackathon using Google ADK, Gemini 2.5 Flash, Multimodal Vision OCR, BigQuery, and RAG to assist vulnerable populations with government welfare schemes.">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/project-detail.css">
+  <link rel="stylesheet" href="../css/style.css?v=4.0">
+  <link rel="stylesheet" href="../css/project-detail.css?v=4.0">
 </head>
 
 <body>
 
+  <!-- Warm paper interactive background -->
+  <canvas id="bgCanvas"></canvas>
+
   <!-- ========== NAVBAR ========== -->
   <nav class="navbar scrolled" id="navbar">
     <div class="container">
-      <a href="../index.html" class="nav-logo">YB.</a>
+      <div class="nav-brand">
+        <a href="../index.html" class="nav-logo">Yash Bhawar</a>
+        <span class="nav-role-badge">AI &amp; Data</span>
+      </div>
       <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html#work">Selected Work</a></li>
+        <li><a href="../index.html#projects">More Projects</a></li>
+        <li><a href="../index.html#approach">How I Work</a></li>
         <li><a href="../index.html#about">About</a></li>
-        <li><a href="../index.html#data-analytics">Analytics</a></li>
-        <li><a href="../index.html#machine-learning">ML</a></li>
-        <li><a href="../index.html#ai-llm">AI & LLM</a></li>
         <li><a href="../index.html#contact">Contact</a></li>
       </ul>
-      <div class="hamburger" id="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
+      <div class="nav-actions">
+        <button class="companion-toggle" id="companionToggle" type="button" title="Toggle paper bird cursor companion">Bird: On</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </nav>
@@ -35,12 +44,12 @@
   <!-- ========== PROJECT HERO ========== -->
   <section class="project-hero">
     <div class="container">
-      <a href="../index.html#ai-llm" class="back-link">← Back to Projects</a>
+      <a href="../index.html#projects" class="back-link">← Back to Projects</a>
       <div class="project-hero-content">
-        <span class="section-label">AI & LLM Project · Google GenAI Hackathon</span>
+        <span class="section-label">AI Project · Google GenAI Hackathon</span>
         <h1 class="project-detail-title">Community Care Navigator</h1>
         <p class="project-detail-tagline">
-          A multilingual decision intelligence platform built for the Google GenAI Hackathon. It enables citizens to discover welfare schemes, locate healthcare facilities, and receive personalized guidance through natural conversation in English, Hindi, and regional languages.
+          A multilingual decision-support app built for the Google GenAI Hackathon. It enables citizens to discover welfare schemes, locate healthcare facilities, and receive personalized guidance through natural conversation in English, Hindi, and regional languages.
         </p>
         <div class="project-detail-tags">
           <span class="tag ml">Google ADK</span>
@@ -65,13 +74,13 @@
     <div class="container">
       <div class="content-grid">
         <div class="content-block">
-          <h2 class="detail-section-title">💡 The Problem</h2>
+          <h2 class="detail-section-title">💡 What was broken</h2>
           <p>
             Citizens often miss out on government welfare programs due to language barriers, complex eligibility rules, fragmented official portals, and difficult manual application paperwork.
           </p>
         </div>
         <div class="content-block">
-          <h2 class="detail-section-title">🎯 The Solution</h2>
+          <h2 class="detail-section-title">🎯 What I built</h2>
           <p>
             <strong>Community Care Navigator</strong> uses Google ADK and Gemini 2.5 Flash to provide an accessible multilingual assistant. Users can chat naturally or upload photos of identity and income documents; the agent parses document text via multimodal OCR, matches criteria against scheme databases with vector RAG, and explains step-by-step how to apply.
           </p>
@@ -210,7 +219,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js"></script>
+  <script src="../js/main.js?v=4.0"></script>
   <!-- Vercel Web Analytics -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };

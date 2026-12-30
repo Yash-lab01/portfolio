@@ -6,28 +6,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>WanderAI — Multi-Agent AI Travel Planner — Yash Bhawar</title>
   <meta name="description"
-    content="An autonomous conversational multi-agent AI travel planner built with LangGraph, Next.js 16, FastAPI, Gemini 3.5 Flash, Groq, ChromaDB, Leaflet, and Playwright for personalized day-by-day itineraries and hidden gem discovery.">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/project-detail.css">
+    content="An conversational multi-agent AI travel planner built with LangGraph, Next.js 16, FastAPI, Gemini 3.5 Flash, Groq, ChromaDB, Leaflet, and Playwright for personalized day-by-day itineraries and hidden gem discovery.">
+  <link rel="stylesheet" href="../css/style.css?v=4.0">
+  <link rel="stylesheet" href="../css/project-detail.css?v=4.0">
 </head>
 
 <body>
 
+  <!-- Warm paper interactive background -->
+  <canvas id="bgCanvas"></canvas>
+
   <!-- ========== NAVBAR ========== -->
   <nav class="navbar scrolled" id="navbar">
     <div class="container">
-      <a href="../index.html" class="nav-logo">YB.</a>
+      <div class="nav-brand">
+        <a href="../index.html" class="nav-logo">Yash Bhawar</a>
+        <span class="nav-role-badge">AI &amp; Data</span>
+      </div>
       <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html#work">Selected Work</a></li>
+        <li><a href="../index.html#projects">More Projects</a></li>
+        <li><a href="../index.html#approach">How I Work</a></li>
         <li><a href="../index.html#about">About</a></li>
-        <li><a href="../index.html#ai-llm">AI & LLM</a></li>
-        <li><a href="../index.html#machine-learning">ML</a></li>
-        <li><a href="../index.html#data-analytics">Analytics</a></li>
         <li><a href="../index.html#contact">Contact</a></li>
       </ul>
-      <div class="hamburger" id="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
+      <div class="nav-actions">
+        <button class="companion-toggle" id="companionToggle" type="button" title="Toggle paper bird cursor companion">Bird: On</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </nav>
@@ -35,9 +44,9 @@
   <!-- ========== PROJECT HERO ========== -->
   <section class="project-hero">
     <div class="container">
-      <a href="../index.html#ai-llm" class="back-link">← Back to Projects</a>
+      <a href="../index.html#work" class="back-link">← Back to Projects</a>
       <div class="project-hero-content">
-        <span class="section-label">Flagship AI & LLM Project</span>
+        <span class="section-label">Selected Work</span>
         <h1 class="project-detail-title">WanderAI — Multi-Agent AI Travel Planner</h1>
         <p class="project-detail-tagline">
           An autonomous multi-agent travel system that builds spatially coherent day-by-day itineraries. It combines LangGraph state machines with K-means++ coordinate clustering, Reddit community sentiment scoring, and an interactive drag-and-drop timeline with Playwright PDF export.
@@ -81,15 +90,15 @@
     <div class="container">
       <div class="content-grid">
         <div class="content-block">
-          <h2 class="detail-section-title">💡 The Problem</h2>
+          <h2 class="detail-section-title">💡 What was broken</h2>
           <p>
-            Standard AI travel planners are simple wrappers around single LLM prompts. They often hallucinate attractions, generate geographically chaotic routes (causing zig-zag transit across cities), push generic tourist traps, and lack persistent state for iterative editing.
+            Standard AI travel planners are simple wrappers around single LLM prompts. They often hallucinate attractions, create messy routes that send you zig-zagging across a city, push generic tourist traps, and lack persistent state for iterative editing.
           </p>
         </div>
         <div class="content-block">
-          <h2 class="detail-section-title">🎯 The Solution</h2>
+          <h2 class="detail-section-title">🎯 What I built</h2>
           <p>
-            <strong>WanderAI</strong> is a <strong>multi-agent state machine</strong> built with LangGraph. Four specialized agents (Intake, Ranker, Planner, Editor) parse requirements with dynamic clarifying questions, surface authentic hidden gems using sentiment-scored Reddit discussions, group attractions using K-means++ geographic clustering, and provide interactive timeline drag-and-drop editing with instant Playwright PDF export.
+            <strong>WanderAI</strong> is a <strong>multi-step agent workflow</strong> built with LangGraph. Four specialized agents (Intake, Ranker, Planner, Editor) parse requirements with dynamic clarifying questions, surface authentic hidden gems using sentiment-scored Reddit discussions, group attractions using K-means++ geographic clustering, and provide interactive timeline drag-and-drop editing with instant Playwright PDF export.
           </p>
         </div>
       </div>
@@ -99,12 +108,12 @@
   <!-- ========== KEY ENGINEERING HIGHLIGHTS ========== -->
   <section class="project-section section-alt">
     <div class="container">
-      <h2 class="detail-section-title center">⚡ Key Engineering Highlights</h2>
+      <h2 class="detail-section-title center">⚡ How It Works</h2>
       <div class="features-grid">
         <div class="feature-card">
           <span class="feature-icon">🤖</span>
           <h3>Dynamic Clarifying Questions</h3>
-          <p>Detects brief prompts (e.g., "3 days in Kyoto") and leverages Gemini 2.0/3.5 Flash to generate context-specific preference chips (vibe, dietary needs, pace) before execution.</p>
+          <p>Detects brief prompts (e.g., "3 days in Kyoto") and uses Gemini 2.0/3.5 Flash to generate context-specific preference chips (vibe, dietary needs, pace) before execution.</p>
         </div>
         <div class="feature-card">
           <span class="feature-icon">💎</span>
@@ -134,7 +143,7 @@
         <div class="feature-card">
           <span class="feature-icon">🧠</span>
           <h3>Fine-Tuned Local LoRA Narration (Llama 3.2)</h3>
-          <p>Custom atmospheric travel narration model fine-tuned on Llama 3.2 3B Instruct via Unsloth/PEFT with GGUF export and zero-latency local Ollama inference fallback.</p>
+          <p>Custom travel storytelling model fine-tuned on Llama 3.2 3B Instruct via Unsloth/PEFT with GGUF export and zero-latency local Ollama inference fallback.</p>
         </div>
         <div class="feature-card">
           <span class="feature-icon">📄</span>
@@ -153,7 +162,7 @@
   <!-- ========== CHRONOLOGICAL SYSTEM WALKTHROUGH ========== -->
   <section class="project-section">
     <div class="container">
-      <h2 class="detail-section-title center">📸 Chronological System Walkthrough</h2>
+      <h2 class="detail-section-title center">📸 App Walkthrough</h2>
       <p style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 32px; font-size: 0.95rem;">
         Follow the multi-agent travel planning journey from initial landing and preference intake to real-time agent reasoning and final interactive map generation.
       </p>
@@ -356,7 +365,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js"></script>
+  <script src="../js/main.js?v=4.0"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       // ---------- Carousel Logic ----------

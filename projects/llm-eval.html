@@ -7,27 +7,36 @@
   <title>LLM Evaluation & Benchmarking Platform — Yash Bhawar</title>
   <meta name="description"
     content="An enterprise-grade, self-hosted LLM Evaluation and Benchmarking Platform engineered for parallel inference, PyTorch BERTScore, tripartite RAG metrics, sentence-level NLI hallucination detection, and FastMCP integration.">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/project-detail.css">
+  <link rel="stylesheet" href="../css/style.css?v=4.0">
+  <link rel="stylesheet" href="../css/project-detail.css?v=4.0">
 </head>
 
 <body>
 
+  <!-- Warm paper interactive background -->
+  <canvas id="bgCanvas"></canvas>
+
   <!-- ========== NAVBAR ========== -->
   <nav class="navbar scrolled" id="navbar">
     <div class="container">
-      <a href="../index.html" class="nav-logo">YB.</a>
+      <div class="nav-brand">
+        <a href="../index.html" class="nav-logo">Yash Bhawar</a>
+        <span class="nav-role-badge">AI &amp; Data</span>
+      </div>
       <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html#work">Selected Work</a></li>
+        <li><a href="../index.html#projects">More Projects</a></li>
+        <li><a href="../index.html#approach">How I Work</a></li>
         <li><a href="../index.html#about">About</a></li>
-        <li><a href="../index.html#data-analytics">Analytics</a></li>
-        <li><a href="../index.html#machine-learning">ML</a></li>
-        <li><a href="../index.html#ai-llm">AI & LLM</a></li>
         <li><a href="../index.html#contact">Contact</a></li>
       </ul>
-      <div class="hamburger" id="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
+      <div class="nav-actions">
+        <button class="companion-toggle" id="companionToggle" type="button" title="Toggle paper bird cursor companion">Bird: On</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </nav>
@@ -35,7 +44,7 @@
   <!-- ========== PROJECT HERO ========== -->
   <section class="project-hero">
     <div class="container">
-      <a href="../index.html#ai-llm" class="back-link">← Back to Projects</a>
+      <a href="../index.html#projects" class="back-link">← Back to Projects</a>
       <div class="project-hero-content">
         <span class="section-label">AI & LLM Platform · Enterprise System</span>
         <h1 class="project-detail-title">LLM Evaluation & Benchmarking Platform</h1>
@@ -69,15 +78,15 @@
     <div class="container">
       <div class="content-grid">
         <div class="content-block">
-          <h2 class="detail-section-title">💡 The Problem</h2>
+          <h2 class="detail-section-title">💡 What was broken</h2>
           <p>
             Engineering teams deploying LLMs to production lack rigorous, automated benchmarking infrastructure to compare frontier models, track prompt regressions, and detect hallucinations before shipping. Manual qualitative testing is subjective, unscalable, and slow, while naive single-prompt evaluation fails to measure critical production failure modes such as semantic drift, context unfaithfulness in RAG pipelines, latency spikes, and cost-per-token efficiency.
           </p>
         </div>
         <div class="content-block">
-          <h2 class="detail-section-title">🎯 The Solution</h2>
+          <h2 class="detail-section-title">🎯 What I built</h2>
           <p>
-            A self-hosted, full-stack <strong>LLM Evaluation & Benchmarking Platform</strong>. It orchestrates parallel inference across frontier models (Gemini 3.5/3.8 Flash, Groq, Qwen, Ollama) via LiteLLM with real-time WebSocket token dispatching to Next.js 15. The evaluation core executes asynchronous PyTorch BERTScore and ROUGE-L calculations, tripartite RAG scoring, sentence-level NLI hallucination detection, Gemini G-Eval rubrics, distributed Celery batch processing, and a native FastMCP server exposing tools directly to Cursor IDE and Claude Desktop.
+            A self-hosted, full-stack <strong>LLM Evaluation & Benchmarking Platform</strong>. It coordinates parallel inference across frontier models (Gemini 3.5/3.8 Flash, Groq, Qwen, Ollama) via LiteLLM with real-time WebSocket token dispatching to Next.js 15. The evaluation core executes asynchronous PyTorch BERTScore and ROUGE-L calculations, tripartite RAG scoring, sentence-level NLI hallucination detection, Gemini G-Eval rubrics, distributed Celery batch processing, and a native FastMCP server exposing tools directly to Cursor IDE and Claude Desktop.
           </p>
         </div>
       </div>
@@ -218,7 +227,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js"></script>
+  <script src="../js/main.js?v=4.0"></script>
   <!-- Vercel Web Analytics -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };

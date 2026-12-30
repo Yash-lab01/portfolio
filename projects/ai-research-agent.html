@@ -6,28 +6,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI Research OS — Autonomous Research Assistant — Yash Bhawar</title>
   <meta name="description"
-    content="An autonomous AI research operating system and multi-agent assistant built with LangGraph, Next.js 15, FastAPI, Qdrant, Groq, and Ollama to discover, ingest, and synthesize scientific papers with paragraph-level citation traceability.">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/project-detail.css">
+    content="An AI research assistant and multi-agent assistant built with LangGraph, Next.js 15, FastAPI, Qdrant, Groq, and Ollama to discover, ingest, and synthesize scientific papers with links back to each source paragraph.">
+  <link rel="stylesheet" href="../css/style.css?v=4.0">
+  <link rel="stylesheet" href="../css/project-detail.css?v=4.0">
 </head>
 
 <body>
 
+  <!-- Warm paper interactive background -->
+  <canvas id="bgCanvas"></canvas>
+
   <!-- ========== NAVBAR ========== -->
   <nav class="navbar scrolled" id="navbar">
     <div class="container">
-      <a href="../index.html" class="nav-logo">YB.</a>
+      <div class="nav-brand">
+        <a href="../index.html" class="nav-logo">Yash Bhawar</a>
+        <span class="nav-role-badge">AI &amp; Data</span>
+      </div>
       <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html#work">Selected Work</a></li>
+        <li><a href="../index.html#projects">More Projects</a></li>
+        <li><a href="../index.html#approach">How I Work</a></li>
         <li><a href="../index.html#about">About</a></li>
-        <li><a href="../index.html#data-analytics">Analytics</a></li>
-        <li><a href="../index.html#machine-learning">ML</a></li>
-        <li><a href="../index.html#ai-llm">AI & LLM</a></li>
         <li><a href="../index.html#contact">Contact</a></li>
       </ul>
-      <div class="hamburger" id="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
+      <div class="nav-actions">
+        <button class="companion-toggle" id="companionToggle" type="button" title="Toggle paper bird cursor companion">Bird: On</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </nav>
@@ -35,12 +44,12 @@
   <!-- ========== PROJECT HERO ========== -->
   <section class="project-hero">
     <div class="container">
-      <a href="../index.html#ai-llm" class="back-link">← Back to Projects</a>
+      <a href="../index.html#work" class="back-link">← Back to Projects</a>
       <div class="project-hero-content">
-        <span class="section-label">AI & LLM Project</span>
+        <span class="section-label">AI Project</span>
         <h1 class="project-detail-title">AI Research OS — Autonomous Research Assistant</h1>
         <p class="project-detail-tagline">
-          An end-to-end literature research platform built with LangGraph, Next.js 15, and Qdrant. Discovers arXiv preprints, parses multi-column PDFs with Docling, captions diagrams using local vision models, and generates verified literature reviews with paragraph-level clickable citations.
+          An research reading and writing tool built with LangGraph, Next.js 15, and Qdrant. Discovers arXiv preprints, parses multi-column PDFs with Docling, captions diagrams using local vision models, and generates verified literature reviews with clickable links to each source paragraph.
         </p>
         <div class="project-detail-tags">
           <span class="tag ml">LangGraph</span>
@@ -79,13 +88,13 @@
     <div class="container">
       <div class="content-grid">
         <div class="content-block">
-          <h2 class="detail-section-title">💡 The Problem</h2>
+          <h2 class="detail-section-title">💡 What was broken</h2>
           <p>
             Researchers face an overwhelming influx of new papers weekly. Standard chat models struggle with two-column academic layouts, mishandle mathematical formulas, cannot interpret embedded architecture diagrams, and frequently hallucinate paper citations.
           </p>
         </div>
         <div class="content-block">
-          <h2 class="detail-section-title">🎯 The Solution</h2>
+          <h2 class="detail-section-title">🎯 What I built</h2>
           <p>
             <strong>AI Research OS</strong> coordinates a specialized 4-agent LangGraph pipeline (Planner, Search, Reading, Writing). It parses arXiv PDFs using Docling layout analysis and Qwen2.5-VL vision models, indexes chunks in a Qdrant vector database, and streams responses with exact paragraph-level citation badges so every claim is verifiable.
           </p>
@@ -136,7 +145,7 @@
   <!-- ========== CHRONOLOGICAL INTERFACE WALKTHROUGH ========== -->
   <section class="project-section">
     <div class="container">
-      <h2 class="detail-section-title center">📸 Chronological System Walkthrough & Core Pillars</h2>
+      <h2 class="detail-section-title center">📸 App Walkthrough</h2>
       <p style="text-align: center; color: var(--text-secondary); max-width: 700px; margin: 0 auto 32px; font-size: 0.95rem;">
         Explore the primary user journeys across the 3 core pillars of AI Research OS: arXiv preprint ingestion, comparative multi-paper synthesis, and interactive multimodal RAG copilot.
       </p>
@@ -282,7 +291,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js"></script>
+  <script src="../js/main.js?v=4.0"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       // ---------- Carousel Logic ----------

@@ -4,36 +4,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yash Bhawar — AI/ML Engineer & Systems Builder</title>
+  <title>Yash Bhawar — AI/ML Engineer &amp; Data Builder</title>
   <meta name="description"
-    content="Engineering portfolio of Yash Bhawar. Deterministic agent graphs, local-first LLM pipelines, and analytical data systems.">
-  <meta property="og:title" content="Yash Bhawar — AI/ML Engineer & Systems Builder">
-  <meta property="og:description" content="Deterministic multi-agent graphs, offline-first LLM pipelines, and analytical data systems.">
+    content="Portfolio of Yash Bhawar. I build practical AI agents, local LLM tools, and clean data dashboards.">
+  <meta property="og:title" content="Yash Bhawar — AI/ML Engineer &amp; Data Builder">
+  <meta property="og:description" content="Practical AI agents, local LLM tools, and data dashboards built from scratch.">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="css/style.css?v=3.1">
+  <link rel="stylesheet" href="css/style.css?v=4.1">
 </head>
 
 <body>
 
-  <!-- ========== INTERACTIVE BLUEPRINT BACKGROUND CANVAS ========== -->
+  <!-- Warm paper interactive background -->
   <canvas id="bgCanvas"></canvas>
 
   <!-- ========== NAVBAR ========== -->
   <nav class="navbar" id="navbar">
     <div class="container">
       <div class="nav-brand">
-        <a href="#hero" class="nav-logo">Yash Bhawar</a>
-        <span class="nav-role-badge">AI/ML & Systems</span>
+        <a href="#top" class="nav-logo">Yash Bhawar</a>
+        <span class="nav-role-badge">AI &amp; Data</span>
       </div>
+
       <ul class="nav-links" id="navLinks">
-        <li><a href="#hero">Overview</a></li>
-        <li><a href="#systems-profile">System Profile</a></li>
-        <li><a href="#about">Philosophy</a></li>
-        <li><a href="#flagships">Flagship Systems</a></li>
-        <li><a href="#catalog">Repository Index</a></li>
-        <li><a href="#toolkit">Toolkit</a></li>
+        <li><a href="#work">Selected Work</a></li>
+        <li><a href="#projects">More Projects</a></li>
+        <li><a href="#approach">How I Work</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li class="nav-resume-dropdown" id="resumeDropdown">
+      </ul>
+
+      <div class="nav-actions">
+        <button class="companion-toggle" id="companionToggle" type="button" title="Toggle paper bird cursor companion">Bird: On</button>
+        <div class="nav-resume-dropdown" id="resumeDropdown">
           <button class="nav-resume-btn" type="button" aria-haspopup="true">
             <span>Resume</span>
             <span>↓</span>
@@ -48,756 +51,568 @@
               <span>Data Analyst (PDF)</span>
             </a>
           </div>
-        </li>
-      </ul>
-      <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
+        </div>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </nav>
 
-  <!-- ========== 1ST PAGE: FULLSCREEN LANDING HERO (BIG NAME) ========== -->
-  <section class="hero-landing" id="hero">
+  <!-- ========== HERO (Merged & Clean) ========== -->
+  <section class="hero" id="top">
     <div class="container">
-      <div class="hero-landing-content">
-        
-        <div class="hero-status-tag">
-          <span class="status-dot"></span>
-          <span>Available for AI/ML & Data Engineering Roles</span>
-        </div>
-
-        <p class="hero-greeting">Hello, I'm</p>
-        <h1 class="hero-big-name">Yash Bhawar</h1>
-        
-        <p class="hero-tagline">
-          <span class="hero-typed" id="heroTyped"></span>
-        </p>
-
-        <p class="hero-landing-desc">
-          Building reliable multi-agent systems, local-first RAG pipelines, and analytical data models. Focused on practical engineering: reducing hallucinations, keeping latency low, and anchoring every response in real data.
-        </p>
-
-        <div class="hero-landing-buttons">
-          <a href="#systems-profile" class="btn btn-primary">Explore Systems ↓</a>
-          <a href="https://github.com/Yash-lab01" target="_blank" rel="noopener" class="btn btn-secondary">GitHub Profile (Yash-lab01) ↗</a>
-        </div>
-
-        <!-- Verified Impact Metrics Bar -->
-        <div class="hero-stats-bar">
-          <div class="stat-item">
-            <span class="stat-number">8+</span>
-            <span class="stat-label">AI & LLM Systems</span>
+      <div class="hero-layout">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>Open to AI/ML &amp; Data roles · Pune, India</span>
           </div>
-          <div class="stat-item">
-            <span class="stat-number">3+</span>
-            <span class="stat-label">Hackathon Solutions</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">120+</span>
-            <span class="stat-label">Datasets Analyzed</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">100%</span>
-            <span class="stat-label">Open Source Code</span>
-          </div>
-        </div>
-
-        <div class="hero-scroll-prompt">
-          <span>Scroll to Profile</span>
-          <div class="scroll-stem"></div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== 2ND PAGE: SYSTEM PROFILE & TECHNICAL INSPECTOR ========== -->
-  <section class="systems-profile" id="systems-profile">
-    <div class="container">
-      <div class="hero-grid">
-
-        <!-- Left Column: Personal Manifesto & Context -->
-        <div class="hero-intro">
-          <span class="section-label">Engineering Profile</span>
-          <h2 class="hero-title" style="font-size: clamp(2rem, 3.8vw, 3rem);">
-            Systems that reason.<br>
-            Data that delivers.
-          </h2>
-
-          <p class="hero-manifesto">
-            I specialize in architecting <strong>stateful multi-agent workflows</strong>, <strong>hybrid local/cloud LLM pipelines</strong>, and <strong>structured data models</strong>. My goal is to build AI systems that are deterministic, cost-effective, and directly verifiable against real data.
+          <h1 class="hero-name">Hi, I'm Yash Bhawar.</h1>
+          <p class="hero-role"><span class="hero-typed" id="heroTyped">AI &amp; ML Engineer</span></p>
+          <p class="hero-bio">
+            I build AI tools that do real work — multi-step agents, local LLM apps, and clean data dashboards. I care more about honest results, fast responses, and readable code than hype.
           </p>
-
-          <div class="hero-specs">
-            <div class="hero-spec-item">
-              <span class="spec-label">Core Focus:</span>
-              <span>LangGraph state machines, hybrid local/cloud inference (Ollama + Groq), RAG citation tracing</span>
-            </div>
-            <div class="hero-spec-item">
-              <span class="spec-label">Open Source:</span>
-              <span>8 production codebases published on GitHub with runnable benchmarks</span>
-            </div>
-            <div class="hero-spec-item">
-              <span class="spec-label">Location:</span>
-              <span>Pune, India · Open to high-impact onsite and remote engineering roles</span>
-            </div>
-          </div>
-
-          <div class="hero-actions">
-            <a href="#flagships" class="btn btn-primary">Browse Flagships ↓</a>
-            <a href="https://github.com/Yash-lab01" target="_blank" rel="noopener" class="btn btn-secondary">GitHub Profile (Yash-lab01) ↗</a>
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">See My Work ↓</a>
+            <a href="https://github.com/Yash-lab01" target="_blank" rel="noopener" class="btn btn-secondary">GitHub ↗</a>
+            <button class="btn btn-quiet" type="button" data-copy-email="yashpbhawar2003@gmail.com">Copy email</button>
           </div>
         </div>
 
-        <!-- Right Column: Live Technical System Inspector -->
-        <div class="hero-inspector">
-          <div class="inspector-header">
-            <div class="inspector-dots">
-              <span></span><span></span><span></span>
-            </div>
-            <span>ACTIVE_SYSTEM: WanderAI v4.2</span>
-            <span style="color: #34d399;">● RUNNING</span>
+        <aside class="glance-card" aria-label="Quick overview">
+          <div class="glance-header">
+            <span>At a glance</span>
+            <span>2026</span>
           </div>
-          <div class="inspector-body">
-            <div class="inspector-row">
-              <span class="inspector-key">Architecture</span>
-              <span class="inspector-val">LangGraph (4-Agent StateMachine)</span>
+          <div class="glance-stats">
+            <div class="glance-stat">
+              <span class="glance-stat-num">11</span>
+              <span class="glance-stat-label">Projects shared</span>
             </div>
-            <div class="inspector-row">
-              <span class="inspector-key">Persistence</span>
-              <span class="inspector-val">SQLite (checkpoints.db)</span>
+            <div class="glance-stat">
+              <span class="glance-stat-num">3</span>
+              <span class="glance-stat-label">Hackathon builds</span>
             </div>
-            <div class="inspector-row">
-              <span class="inspector-key">Spatial Engine</span>
-              <span class="inspector-val">K-means++ Coordinate Clustering</span>
+            <div class="glance-stat">
+              <span class="glance-stat-num">120+</span>
+              <span class="glance-stat-label">Datasets explored</span>
             </div>
-            <div class="inspector-row">
-              <span class="inspector-key">Gem Discovery</span>
-              <span class="inspector-val amber">Log-Norm Formula (Reddit+Tavily)</span>
-            </div>
-            <div class="inspector-row">
-              <span class="inspector-key">Model Routing</span>
-              <span class="inspector-val">Gemini 3.5 + Groq Qwen 27B</span>
-            </div>
-            <div class="inspector-row">
-              <span class="inspector-key">Export Formats</span>
-              <span class="inspector-val emerald">Playwright PDF + RFC 5545 .ics</span>
-            </div>
-
-            <div class="inspector-code-block">
-// Log-normalized scoring formula (7/7 tests passing)
-hidden_gem_score = clamp(
-  (min(mentions, 20)/20) * ((sentiment + 1)/2)
-  + (source_diversity >= 2 ? 0.2 : 0)
-  - log(reviews + 1) / log(max_reviews + 1),
-  0.0, 1.0
-)
+            <div class="glance-stat">
+              <span class="glance-stat-num">100%</span>
+              <span class="glance-stat-label">Open source code</span>
             </div>
           </div>
-          <div class="inspector-footer">
-            <span>Verified with 24/24 unit tests</span>
-            <a href="projects/ai-travel-assistant.html">Inspect Architecture →</a>
+          <div class="glance-notes">
+            <div class="glance-note-row">
+              <span class="glance-note-key">Focus</span>
+              <span class="glance-note-val">AI agents, RAG &amp; BI dashboards</span>
+            </div>
+            <div class="glance-note-row">
+              <span class="glance-note-key">Stack</span>
+              <span class="glance-note-val">Python, FastAPI, LangGraph, Next.js</span>
+            </div>
+            <div class="glance-note-row">
+              <span class="glance-note-key">Based in</span>
+              <span class="glance-note-val">Pune · Remote or onsite</span>
+            </div>
           </div>
-        </div>
-
+        </aside>
       </div>
     </div>
   </section>
 
-  <!-- ========== SECTION 2: ENGINEERING PHILOSOPHY ========== -->
-  <section class="philosophy-section" id="about">
+  <!-- ========== SELECTED WORK (2 Flagships) ========== -->
+  <section class="work-section" id="work">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">Engineering Philosophy</span>
-        <h2 class="section-title">How I Build Systems That Work in the Real World</h2>
-        <p class="section-subtitle">A practical look at production AI: why monolithic prompts fail, where local quantization matters, and how data integrity drives every model.</p>
-      </div>
-
-      <div class="philosophy-grid">
-        <div class="philosophy-card">
-          <span class="philosophy-index">PRINCIPLE 01</span>
-          <h3 class="philosophy-title">Stateful Workflows Over Monolithic Prompts</h3>
-          <p>
-            Single, giant prompts tend to drift, hallucinate details, and struggle with arithmetic. I break complex systems into <strong>stateful LangGraph agent nodes</strong> with validated Pydantic schemas. Heavy computations — like spatial clustering, geo-routing, and math formulas — run through deterministic Python solvers rather than burning AI tokens.
-          </p>
-        </div>
-
-        <div class="philosophy-card">
-          <span class="philosophy-index">PRINCIPLE 02</span>
-          <h3 class="philosophy-title">Hybrid Latency & Cost-Effective Routing</h3>
-          <p>
-            Sending every request to a 70B cloud LLM leads to high latency and ballooning API bills. I engineer <strong>multi-tier routing architectures</strong>: sub-millisecond classifiers and local quantized models (Ollama) handle straightforward tasks instantly, reserving high-parameter cloud models strictly for complex reasoning and synthesis.
-          </p>
-        </div>
-
-        <div class="philosophy-card">
-          <span class="philosophy-index">PRINCIPLE 03</span>
-          <h3 class="philosophy-title">Verifiable Grounding & Citation Traceability</h3>
-          <p>
-            In real-world applications, unverified AI outputs are a liability. Every RAG architecture I build guarantees <strong>source grounding</strong> — linking responses to paragraph-level citation anchors, vector similarity scores, and strict schema validation so outputs can always be traced back to raw data.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== SECTION 3: FLAGSHIP SPOTLIGHT SHOWCASES ========== -->
-  <section class="flagship-section" id="flagships">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Deep-Dive Spotlights</span>
-        <h2 class="section-title">Flagship Engineering Projects</h2>
-        <p class="section-subtitle">Comprehensive systems engineered from scratch: complete state machines, custom mathematical scoring, real-time data pipelines, and production UI.</p>
+        <span class="section-label">Selected Work</span>
+        <h2 class="section-title">Two projects I'm most proud of</h2>
+        <p class="section-subtitle">Full builds from scratch — clean backend pipelines, simple UIs, and links to screenshots and source code.</p>
       </div>
 
       <!-- Flagship 1: WanderAI -->
-      <div class="flagship-showcase">
+      <article class="flagship-card">
         <div class="flagship-body">
-          <span class="flagship-badge">FLAGSHIP SYSTEM 01 · MULTI-AGENT STATE MACHINE</span>
-          <h3 class="flagship-title">WanderAI — AI Travel Planner</h3>
-          <p class="flagship-description">
-            An autonomous multi-agent travel system built with LangGraph and Next.js 16. Resolves spatial disorientation and routing bugs in standard LLMs through K-means++ coordinate clustering, community sentiment analysis, and interactive timeline drag-and-drop editing.
+          <div class="flagship-meta">
+            <span class="flagship-num">01 · TRAVEL PLANNER</span>
+            <span class="flagship-proof">24/24 tests passing</span>
+          </div>
+          <h3 class="flagship-title">WanderAI</h3>
+          <p class="flagship-desc">
+            A trip planner that builds day-by-day itineraries without sending you back and forth across the city. It asks a few quick questions, finds local spots people actually talk about, and lets you drag stops around on a timeline.
           </p>
-          <div class="flagship-specs-box">
-            <div class="flagship-spec-row">
-              <span class="flagship-spec-label">Core Problem:</span>
-              <span class="flagship-spec-detail">Standard LLMs generate geographically chaotic routes (causing zig-zag transit), hallucinate closed attractions, and lack persistent state for iterative editing.</span>
-            </div>
-            <div class="flagship-spec-row">
-              <span class="flagship-spec-label">Architecture:</span>
-              <span class="flagship-spec-detail">4-Agent LangGraph workflow (Intake, Ranker, Planner, Editor) with SQLite checkpoints and dynamic preference clarification.</span>
-            </div>
-            <div class="flagship-spec-row">
-              <span class="flagship-spec-label">Custom Engine:</span>
-              <span class="flagship-spec-detail">Log-normalized ranking formula balancing Reddit and travel blog sentiment against Google Places review volumes.</span>
-            </div>
-            <div class="flagship-spec-row">
-              <span class="flagship-spec-label">Real Data:</span>
-              <span class="flagship-spec-detail">K-means++ spatial POI clustering, live Open-Meteo forecasts, and a 4-tier zero-auth Wikipedia photography cascade.</span>
-            </div>
+          <div class="flagship-points">
+            <p class="flagship-point"><strong>Problem it fixes:</strong> Most AI planners invent closed places, mix neighborhoods together, and forget your edits.</p>
+            <p class="flagship-point"><strong>How it works:</strong> Four small LangGraph agents handle questions, spot ranking, daily clustering, and live edits — saved to SQLite.</p>
+            <p class="flagship-point"><strong>Real data:</strong> Uses Reddit mentions, Google Places counts, Open-Meteo weather, and real Wikipedia photos.</p>
           </div>
           <div class="flagship-tags">
             <span class="tag">LangGraph</span>
             <span class="tag">Next.js 16</span>
             <span class="tag">FastAPI</span>
-            <span class="tag">Gemini 3.5</span>
-            <span class="tag">ChromaDB</span>
+            <span class="tag">Gemini</span>
             <span class="tag">Leaflet</span>
-            <span class="tag">LoRA Llama 3.2</span>
           </div>
           <div class="flagship-actions">
-            <a href="projects/ai-travel-assistant.html" class="btn btn-primary">Read Architecture Log →</a>
-            <a href="https://github.com/Yash-lab01/AI-Travel-Assistant" target="_blank" rel="noopener" class="btn btn-secondary">Source Code ↗</a>
+            <a href="projects/ai-travel-assistant.html" class="btn btn-primary">Read Story &amp; Screenshots →</a>
+            <a href="https://github.com/Yash-lab01/AI-Travel-Assistant" target="_blank" rel="noopener" class="btn btn-secondary">Code ↗</a>
           </div>
         </div>
 
-        <div class="flagship-diagram-panel">
-          <div class="diagram-chrome">
-            <div class="inspector-dots">
-              <span></span><span></span><span></span>
-            </div>
-            <span class="diagram-title">GRAPH: wanderai_state_machine</span>
-            <span class="diagram-status">● 4 AGENTS</span>
+        <div class="flagship-flow">
+          <div class="flow-topbar">
+            <div class="flow-dots"><span></span><span></span><span></span></div>
+            <span>wanderai_flow</span>
+            <span>4 steps</span>
           </div>
-          <div class="diagram-canvas">
-            <div class="flow-stack">
-              <div class="flow-node">
-                <div class="flow-node-head">
-                  <span class="flow-step">01 · INTAKE</span>
-                  <span class="flow-chip">Gemini 3.5 Flash</span>
-                </div>
-                <p class="flow-node-desc">Detects brief prompts and emits dynamic preference chips (vibe, diet, pace).</p>
+          <div class="flow-canvas">
+            <div class="flow-step-card">
+              <div class="flow-step-head">
+                <span class="flow-step-title">1. Intake</span>
+                <span class="flow-chip">Gemini 3.5</span>
               </div>
-              <div class="flow-connector" aria-hidden="true"><span></span></div>
+              <p class="flow-step-text">Spots vague prompts and asks quick chips for vibe, food, and pace.</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true"><span></span></div>
 
-              <div class="flow-node">
-                <div class="flow-node-head">
-                  <span class="flow-step">02 · RANKER</span>
-                  <span class="flow-chip amber">VADER + Tavily</span>
-                </div>
-                <p class="flow-node-desc">Log-normalized hidden gem score across Reddit sentiment and Google Places volume.</p>
+            <div class="flow-step-card">
+              <div class="flow-step-head">
+                <span class="flow-step-title">2. Ranker</span>
+                <span class="flow-chip warm">Hidden Gems</span>
               </div>
-              <div class="flow-connector" aria-hidden="true"><span></span></div>
+              <p class="flow-step-text">Weighs Reddit &amp; blog praise against review counts to surface quiet favorites.</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true"><span></span></div>
 
-              <div class="flow-node">
-                <div class="flow-node-head">
-                  <span class="flow-step">03 · PLANNER</span>
-                  <span class="flow-chip cyan">K-means++</span>
-                </div>
-                <p class="flow-node-desc">Daily spatial POI clusters, Open-Meteo weather, and 4-tier Wiki photo cascade.</p>
+            <div class="flow-step-card">
+              <div class="flow-step-head">
+                <span class="flow-step-title">3. Planner</span>
+                <span class="flow-chip ink">K-means++</span>
               </div>
-              <div class="flow-connector" aria-hidden="true"><span></span></div>
+              <p class="flow-step-text">Groups nearby stops into each day with live weather and real photos.</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true"><span></span></div>
 
-              <div class="flow-node">
-                <div class="flow-node-head">
-                  <span class="flow-step">04 · EDITOR</span>
-                  <span class="flow-chip emerald">Live Patching</span>
-                </div>
-                <p class="flow-node-desc">Multi-turn edits (swap, remove, adjust pace) with drag-and-drop transit recalc.</p>
+            <div class="flow-step-card">
+              <div class="flow-step-head">
+                <span class="flow-step-title">4. Editor</span>
+                <span class="flow-chip sage">Drag &amp; Drop</span>
               </div>
+              <p class="flow-step-text">Swaps places, changes pace, and recalculates travel time on the spot.</p>
             </div>
 
-            <div class="flow-persistence">
-              <span class="flow-persistence-tag">STATE</span>
-              <span>SQLite <code>checkpoints.db</code> · LoRA Llama 3.2 narration</span>
+            <div class="flow-note">
+              <span class="flow-note-label">Saved in</span>
+              <span>SQLite checkpoints · Export to PDF or .ics calendar</span>
             </div>
           </div>
-          <div class="diagram-footer">
-            <span>Outputs: Playwright PDF · RFC 5545 .ics</span>
-            <a href="projects/ai-travel-assistant.html">View Screenshots →</a>
+          <div class="flow-footer">
+            <span>Includes local Llama 3.2 narration</span>
+            <a href="projects/ai-travel-assistant.html">View screenshots →</a>
           </div>
         </div>
-      </div>
+      </article>
 
       <!-- Flagship 2: AI Research OS -->
-      <div class="flagship-showcase">
+      <article class="flagship-card">
         <div class="flagship-body">
-          <span class="flagship-badge">FLAGSHIP SYSTEM 02 · LOCAL-FIRST RAG SYSTEM</span>
+          <div class="flagship-meta">
+            <span class="flagship-num">02 · PAPER ASSISTANT</span>
+            <span class="flagship-proof">Local + cloud routing</span>
+          </div>
           <h3 class="flagship-title">AI Research OS</h3>
-          <p class="flagship-description">
-            An end-to-end literature research platform combining arXiv paper discovery, layout-aware PDF parsing, vision models for figure captioning, and multi-agent literature survey synthesis.
+          <p class="flagship-desc">
+            A reading and writing helper for research papers. It pulls preprints from arXiv, reads multi-column PDFs (including tables and diagrams), and writes summaries where every claim links back to the exact paragraph.
           </p>
-          <div class="flagship-specs-box">
-            <div class="flagship-spec-row">
-              <span class="flagship-spec-label">Core Problem:</span>
-              <span class="flagship-spec-detail">Standard chat models shred complex multi-column academic papers, hallucinate mathematical formulas, and cannot reference visual figures or provide verifiable citations.</span>
-            </div>
-            <div class="flagship-spec-row">
-              <span class="flagship-spec-label">Parsing Pipeline:</span>
-              <span class="flagship-spec-detail">Docling layout analyzer with local Qwen2.5-VL vision models for extracting and captioning technical figures and tables.</span>
-            </div>
-            <div class="flagship-spec-row">
-              <span class="flagship-spec-label">Orchestration:</span>
-              <span class="flagship-spec-detail">4-agent cyclic LangGraph team with dual router: local Ollama for background parsing and Groq 70B for real-time synthesis.</span>
-            </div>
-            <div class="flagship-spec-row">
-              <span class="flagship-spec-label">Traceability:</span>
-              <span class="flagship-spec-detail">Qdrant vector similarity search with Server-Sent Events (SSE) streaming and clickable paragraph-level citation anchors.</span>
-            </div>
+          <div class="flagship-points">
+            <p class="flagship-point"><strong>Problem it fixes:</strong> Normal chatbots scramble two-column PDFs, miss charts, and make up fake citations.</p>
+            <p class="flagship-point"><strong>How it works:</strong> Uses Docling for layout and a local vision model for figures, then stores chunks in Qdrant for fast search.</p>
+            <p class="flagship-point"><strong>Smart routing:</strong> Runs heavy background reading on local Ollama and live chat on Groq 70B.</p>
           </div>
           <div class="flagship-tags">
             <span class="tag">LangGraph</span>
             <span class="tag">Docling</span>
             <span class="tag">Qdrant</span>
+            <span class="tag">Ollama</span>
             <span class="tag">Groq 70B</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">Next.js 15</span>
           </div>
           <div class="flagship-actions">
-            <a href="projects/ai-research-agent.html" class="btn btn-primary">Read Architecture Log →</a>
-            <a href="https://github.com/Yash-lab01/Autonomous-Research-Assistant" target="_blank" rel="noopener" class="btn btn-secondary">Source Code ↗</a>
+            <a href="projects/ai-research-agent.html" class="btn btn-primary">Read Story &amp; Screenshots →</a>
+            <a href="https://github.com/Yash-lab01/Autonomous-Research-Assistant" target="_blank" rel="noopener" class="btn btn-secondary">Code ↗</a>
           </div>
         </div>
 
-        <div class="flagship-diagram-panel">
-          <div class="diagram-chrome">
-            <div class="inspector-dots">
-              <span></span><span></span><span></span>
-            </div>
-            <span class="diagram-title">PIPELINE: research_os_rag</span>
-            <span class="diagram-status">● HYBRID LLM</span>
+        <div class="flagship-flow">
+          <div class="flow-topbar">
+            <div class="flow-dots"><span></span><span></span><span></span></div>
+            <span>research_os_flow</span>
+            <span>4 steps</span>
           </div>
-          <div class="diagram-canvas">
-            <div class="flow-stack">
-              <div class="flow-node">
-                <div class="flow-node-head">
-                  <span class="flow-step">01 · DISCOVERY</span>
-                  <span class="flow-chip">arXiv API</span>
-                </div>
-                <p class="flow-node-desc">Relevance/date preprint search with batch queue and duplicate prevention.</p>
+          <div class="flow-canvas">
+            <div class="flow-step-card">
+              <div class="flow-step-head">
+                <span class="flow-step-title">1. Find Papers</span>
+                <span class="flow-chip">arXiv API</span>
               </div>
-              <div class="flow-connector" aria-hidden="true"><span></span></div>
+              <p class="flow-step-text">Searches by topic or date and queues papers without duplicates.</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true"><span></span></div>
 
-              <div class="flow-node">
-                <div class="flow-node-head">
-                  <span class="flow-step">02 · PARSER</span>
-                  <span class="flow-chip amber">Docling + VLM</span>
-                </div>
-                <p class="flow-node-desc">Extracts [MATH] and [TABLE] blocks; captions figures via local qwen2.5vl:3b.</p>
+            <div class="flow-step-card">
+              <div class="flow-step-head">
+                <span class="flow-step-title">2. Read PDF</span>
+                <span class="flow-chip warm">Docling + VLM</span>
               </div>
-              <div class="flow-connector" aria-hidden="true"><span></span></div>
+              <p class="flow-step-text">Keeps math and tables intact and captions diagrams locally with Qwen2.5-VL.</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true"><span></span></div>
 
-              <div class="flow-node">
-                <div class="flow-node-head">
-                  <span class="flow-step">03 · RETRIEVAL</span>
-                  <span class="flow-chip cyan">Qdrant</span>
-                </div>
-                <p class="flow-node-desc">Dense vector indexing with exact paragraph-level source citation anchors.</p>
+            <div class="flow-step-card">
+              <div class="flow-step-head">
+                <span class="flow-step-title">3. Store &amp; Search</span>
+                <span class="flow-chip ink">Qdrant</span>
               </div>
-              <div class="flow-connector" aria-hidden="true"><span></span></div>
+              <p class="flow-step-text">Indexes text with exact paragraph anchors so citations stay honest.</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true"><span></span></div>
 
-              <div class="flow-node">
-                <div class="flow-node-head">
-                  <span class="flow-step">04 · SYNTHESIS</span>
-                  <span class="flow-chip emerald">Dual Router</span>
-                </div>
-                <p class="flow-node-desc">Groq llama-3.3-70b for live chat, Ollama qwen2.5:7b bulk failover.</p>
+            <div class="flow-step-card">
+              <div class="flow-step-head">
+                <span class="flow-step-title">4. Write &amp; Chat</span>
+                <span class="flow-chip sage">Auto-Failover</span>
               </div>
+              <p class="flow-step-text">Fast replies from Groq 70B, falling back to local Ollama when rate-limited.</p>
             </div>
 
-            <div class="flow-persistence">
-              <span class="flow-persistence-tag">STREAM</span>
-              <span>SSE step logs · Survey matrices · BibTeX/APA</span>
+            <div class="flow-note">
+              <span class="flow-note-label">Output</span>
+              <span>Clickable citations · Side-by-side comparison · BibTeX/APA</span>
             </div>
           </div>
-          <div class="diagram-footer">
-            <span>4-Agent: Planner · Search · Reading · Writing</span>
-            <a href="projects/ai-research-agent.html">View Screenshots →</a>
+          <div class="flow-footer">
+            <span>Streams live agent progress</span>
+            <a href="projects/ai-research-agent.html">View screenshots →</a>
           </div>
         </div>
-      </div>
-
+      </article>
     </div>
   </section>
 
-  <!-- ========== SECTION 4: REPOSITORY INDEX & CATALOG ========== -->
-  <section class="catalog-section" id="catalog">
+  <!-- ========== MORE PROJECTS (Filterable Grid) ========== -->
+  <section class="projects-section" id="projects">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">Engineering Index</span>
-        <h2 class="section-title">All Systems & Repositories</h2>
-        <p class="section-subtitle">Explore solutions built for hackathons, automated data pipelines, machine learning predictions, and enterprise dashboards.</p>
+        <span class="section-label">More Projects</span>
+        <h2 class="section-title">Everything else I've built</h2>
+        <p class="section-subtitle">Hackathon entries, scraping pipelines, machine learning experiments, and Power BI dashboards.</p>
       </div>
 
-      <!-- Filter Tabs -->
-      <div class="catalog-filter-bar">
-        <button class="filter-btn active" data-filter="all">All Systems (9)</button>
-        <button class="filter-btn" data-filter="ai-agent">AI Agents & LLM (5)</button>
-        <button class="filter-btn" data-filter="machine-learning">Machine Learning (2)</button>
-        <button class="filter-btn" data-filter="data-analytics">Data Analytics (2)</button>
+      <div class="filter-bar">
+        <button class="filter-btn active" type="button" data-filter="all">All (9)</button>
+        <button class="filter-btn" type="button" data-filter="ai-agent">AI &amp; Agents (5)</button>
+        <button class="filter-btn" type="button" data-filter="machine-learning">Machine Learning (2)</button>
+        <button class="filter-btn" type="button" data-filter="data-analytics">Data &amp; BI (2)</button>
       </div>
 
-      <!-- Catalog Grid -->
-      <div class="catalog-grid">
+      <div class="projects-grid">
 
-        <!-- Project: LLM Evaluation & Benchmarking Platform -->
-        <div class="catalog-card" data-category="ai-agent">
-          <div class="catalog-card-thumbnail">
-            <span class="catalog-card-placeholder">LLM Evaluation & Benchmarking Platform</span>
-          </div>
-          <div class="catalog-card-body">
-            <span class="catalog-card-category">ENTERPRISE EVALUATION · FASTMCP & PYTORCH</span>
-            <h3 class="catalog-card-title">LLM Evaluation Platform</h3>
-            <p class="catalog-card-desc">Self-hosted enterprise benchmarking platform for multi-model parallel inference, real-time WebSocket token streaming, PyTorch BERTScore, tripartite RAG metrics, sentence-level NLI hallucination scoring, and native FastMCP agent tools.</p>
-            <ul class="catalog-specs-list">
-              <li>Multi-model parallel streaming (Gemini, Groq, Ollama)</li>
-              <li>PyTorch BERTScore, ROUGE-L & sentence-level NLI hallucination scorer</li>
-              <li>Native FastMCP server for Cursor & Claude Desktop + Celery batch queues</li>
-            </ul>
-            <div class="catalog-card-tags">
+        <!-- LLM Evaluation Platform -->
+        <article class="project-card" data-category="ai-agent">
+          <div class="project-card-body">
+            <span class="project-card-kicker">AI Tools · Evaluation</span>
+            <h3 class="project-card-title">LLM Eval Platform</h3>
+            <p class="project-card-desc">A self-hosted app to compare LLM replies side by side, check for made-up facts, and score quality with BERTScore and ROUGE-L. Also works as an MCP tool inside Cursor and Claude.</p>
+            <div class="project-card-tags">
               <span class="tag">FastAPI</span>
               <span class="tag">Next.js 15</span>
               <span class="tag">PyTorch</span>
               <span class="tag">FastMCP</span>
-              <span class="tag">PostgreSQL</span>
-              <span class="tag">Celery</span>
             </div>
-            <div class="catalog-card-actions">
-              <a href="projects/llm-eval.html" class="catalog-btn catalog-btn-primary">Case Study →</a>
-              <a href="https://github.com/Yash-lab01/LLM-Eval-Platform" target="_blank" rel="noopener" class="catalog-btn catalog-btn-ghost">GitHub ↗</a>
+            <div class="project-card-links">
+              <a href="projects/llm-eval.html" class="card-link card-link-primary">Read more →</a>
+              <a href="https://github.com/Yash-lab01/LLM-Eval-Platform" target="_blank" rel="noopener" class="card-link card-link-ghost">Code ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Project: OptiRoute (AMD Hackathon) -->
-        <div class="catalog-card" data-category="ai-agent">
-          <div class="catalog-card-thumbnail">
-            <img src="assets/images/optiroute.png" alt="OptiRoute Accuracy Router">
+        <!-- OptiRoute -->
+        <article class="project-card" data-category="ai-agent">
+          <div class="project-card-media">
+            <img src="assets/images/optiroute.png" alt="OptiRoute dashboard screenshot">
           </div>
-          <div class="catalog-card-body">
-            <span class="catalog-card-category">HACKATHON WINNER ENTRY · AMD ACT II</span>
-            <h3 class="catalog-card-title">OptiRoute — Accuracy Router</h3>
-            <p class="catalog-card-desc">Hybrid accuracy and token router that evaluates incoming queries, executes deterministic Python AST/SymPy solvers first (at 0 token cost), and routes complex reasoning to cloud LLMs with self-consistency voting.</p>
-            <ul class="catalog-specs-list">
-              <li>Sub-ms TF-IDF query classification</li>
-              <li>Tier-0 Python AST & SymPy solvers (0 token cost)</li>
-              <li>Fireworks AI CoT voting + local Qwen 1.5B fallback</li>
-            </ul>
-            <div class="catalog-card-tags">
-              <span class="tag">AMD Hackathon</span>
+          <div class="project-card-body">
+            <span class="project-card-kicker">Hackathon · AMD Act II</span>
+            <h3 class="project-card-title">OptiRoute</h3>
+            <p class="project-card-desc">A smart router that solves simple math and code questions with Python first (free), sends harder prompts to cloud LLMs, and falls back to a tiny local Qwen model.</p>
+            <div class="project-card-tags">
+              <span class="tag">Python</span>
               <span class="tag">Fireworks AI</span>
               <span class="tag">Qwen 1.5B</span>
               <span class="tag">Docker</span>
             </div>
-            <div class="catalog-card-actions">
-              <a href="projects/optiroute-router.html" class="catalog-btn catalog-btn-primary">Case Study →</a>
-              <a href="https://github.com/Yash-lab01/amd-track1-tokenrouter" target="_blank" rel="noopener" class="catalog-btn catalog-btn-ghost">GitHub ↗</a>
+            <div class="project-card-links">
+              <a href="projects/optiroute-router.html" class="card-link card-link-primary">Read more →</a>
+              <a href="https://github.com/Yash-lab01/amd-track1-tokenrouter" target="_blank" rel="noopener" class="card-link card-link-ghost">Code ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Project: Community Care Navigator (Google GenAI) -->
-        <div class="catalog-card" data-category="ai-agent">
-          <div class="catalog-card-thumbnail">
-            <span class="catalog-card-placeholder">Google GenAI Hackathon Platform</span>
-          </div>
-          <div class="catalog-card-body">
-            <span class="catalog-card-category">NATIONAL HACKATHON · GOOGLE GENAI</span>
-            <h3 class="catalog-card-title">Community Care Navigator</h3>
-            <p class="catalog-card-desc">Multilingual decision intelligence platform built with Google ADK and Gemini 2.5 Flash. Uses multimodal OCR to parse ID documents and matches citizens to welfare schemes using vector RAG.</p>
-            <ul class="catalog-specs-list">
-              <li>Google ADK & Gemini 2.5 Flash conversational agent</li>
-              <li>Multimodal Vision OCR parsing government certificates</li>
-              <li>BigQuery / SQLite hybrid vector RAG with Plotly GIS</li>
-            </ul>
-            <div class="catalog-card-tags">
+        <!-- Community Care Navigator -->
+        <article class="project-card" data-category="ai-agent">
+          <div class="project-card-body">
+            <span class="project-card-kicker">Hackathon · Google GenAI</span>
+            <h3 class="project-card-title">Community Care Navigator</h3>
+            <p class="project-card-desc">Helps citizens find government welfare schemes they qualify for. It reads ID photos using Gemini Vision and answers questions in multiple languages.</p>
+            <div class="project-card-tags">
               <span class="tag">Google ADK</span>
               <span class="tag">Gemini 2.5</span>
-              <span class="tag">BigQuery RAG</span>
-              <span class="tag">Vision OCR</span>
+              <span class="tag">OCR</span>
+              <span class="tag">BigQuery</span>
             </div>
-            <div class="catalog-card-actions">
-              <a href="projects/community-care-navigator.html" class="catalog-btn catalog-btn-primary">Case Study →</a>
-              <a href="https://github.com/Yash-lab01/Community-Care-Navigator---Google-GenAI-Hackathon" target="_blank" rel="noopener" class="catalog-btn catalog-btn-ghost">GitHub ↗</a>
+            <div class="project-card-links">
+              <a href="projects/community-care-navigator.html" class="card-link card-link-primary">Read more →</a>
+              <a href="https://github.com/Yash-lab01/Community-Care-Navigator---Google-GenAI-Hackathon" target="_blank" rel="noopener" class="card-link card-link-ghost">Code ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Project: Market Research Agent -->
-        <div class="catalog-card" data-category="ai-agent">
-          <div class="catalog-card-thumbnail">
-            <span class="catalog-card-placeholder">5-Agent Cyclic LangGraph System</span>
-          </div>
-          <div class="catalog-card-body">
-            <span class="catalog-card-category">AUTONOMOUS MULTI-AGENT SYSTEM</span>
-            <h3 class="catalog-card-title">Market Research Agent</h3>
-            <p class="catalog-card-desc">Autonomous 5-agent LangGraph system that decomposes market inquiries, scrapes live web data, indexes findings in ChromaDB, and compiles structured executive PDF reports.</p>
-            <ul class="catalog-specs-list">
-              <li>5 agents: Planner, Search, Scraper, Verifier, Summarizer</li>
-              <li>ChromaDB vector store RAG for document indexing</li>
-              <li>ReportLab automated executive PDF report generator</li>
-            </ul>
-            <div class="catalog-card-tags">
+        <!-- Market Research Agent -->
+        <article class="project-card" data-category="ai-agent">
+          <div class="project-card-body">
+            <span class="project-card-kicker">AI Agents · Automation</span>
+            <h3 class="project-card-title">Market Research Agent</h3>
+            <p class="project-card-desc">A 5-agent workflow that breaks down a research question, searches the web, fact-checks notes in ChromaDB, and exports a clean PDF summary.</p>
+            <div class="project-card-tags">
               <span class="tag">LangGraph</span>
               <span class="tag">Groq 70B</span>
               <span class="tag">ChromaDB</span>
               <span class="tag">FastAPI</span>
             </div>
-            <div class="catalog-card-actions">
-              <a href="projects/market-research-agent.html" class="catalog-btn catalog-btn-primary">Case Study →</a>
-              <a href="https://github.com/Yash-lab01/Market-Research-Agent" target="_blank" rel="noopener" class="catalog-btn catalog-btn-ghost">GitHub ↗</a>
+            <div class="project-card-links">
+              <a href="projects/market-research-agent.html" class="card-link card-link-primary">Read more →</a>
+              <a href="https://github.com/Yash-lab01/Market-Research-Agent" target="_blank" rel="noopener" class="card-link card-link-ghost">Code ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Project: CompanyLens AI Web Scraper -->
-        <div class="catalog-card" data-category="ai-agent">
-          <div class="catalog-card-thumbnail">
-            <span class="catalog-card-placeholder">Intelligent Sitemap & Scraping Agent</span>
-          </div>
-          <div class="catalog-card-body">
-            <span class="catalog-card-category">PROSPECT INTELLIGENCE PIPELINE</span>
-            <h3 class="catalog-card-title">CompanyLens — AI Scraper</h3>
-            <p class="catalog-card-desc">Automated company intelligence pipeline that crawls target domains with anti-bot bypass, extracts verified contact info using regex pre-processing, and synthesizes business profiles with Gemini 2.5 Flash.</p>
-            <ul class="catalog-specs-list">
-              <li>Intelligent sitemap crawler with Cloudflare bypass</li>
-              <li>Regex pre-harvesting with Gemini 2.5 schema validation</li>
-              <li>FastAPI backend paired with interactive dashboard</li>
-            </ul>
-            <div class="catalog-card-tags">
+        <!-- CompanyLens -->
+        <article class="project-card" data-category="ai-agent">
+          <div class="project-card-body">
+            <span class="project-card-kicker">AI Agents · Web Scraping</span>
+            <h3 class="project-card-title">CompanyLens</h3>
+            <p class="project-card-desc">Give it a company website and it crawls key pages, pulls real emails and phone numbers with regex first, then writes a tidy profile using Gemini 2.5 Flash.</p>
+            <div class="project-card-tags">
               <span class="tag">Gemini 2.5</span>
-              <span class="tag">Cloudscraper</span>
               <span class="tag">FastAPI</span>
+              <span class="tag">Cloudscraper</span>
               <span class="tag">SQLite</span>
             </div>
-            <div class="catalog-card-actions">
-              <a href="projects/company-enrichment-agent.html" class="catalog-btn catalog-btn-primary">Case Study →</a>
-              <a href="https://github.com/Yash-lab01/AI-powered-Website-Scraper-Agent-" target="_blank" rel="noopener" class="catalog-btn catalog-btn-ghost">GitHub ↗</a>
+            <div class="project-card-links">
+              <a href="projects/company-enrichment-agent.html" class="card-link card-link-primary">Read more →</a>
+              <a href="https://github.com/Yash-lab01/AI-powered-Website-Scraper-Agent-" target="_blank" rel="noopener" class="card-link card-link-ghost">Code ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Project: Document AI Platform -->
-        <div class="catalog-card" data-category="machine-learning">
-          <div class="catalog-card-thumbnail">
-            <span class="catalog-card-placeholder">TensorFlow Layout + Local RAG</span>
-          </div>
-          <div class="catalog-card-body">
-            <span class="catalog-card-category">DEEP LEARNING & COMPUTER VISION</span>
-            <h3 class="catalog-card-title">Document AI Platform</h3>
-            <p class="catalog-card-desc">Deep learning document intelligence platform combining TensorFlow computer vision models for layout segmentation with a local LLM and ChromaDB vector pipeline for offline Q&A.</p>
-            <ul class="catalog-specs-list">
-              <li>TensorFlow layout segmentation & document classification</li>
-              <li>ChromaDB vector embeddings for offline Q&A</li>
-              <li>Automated multi-page executive summaries</li>
-            </ul>
-            <div class="catalog-card-tags">
+        <!-- Document AI -->
+        <article class="project-card" data-category="machine-learning">
+          <div class="project-card-body">
+            <span class="project-card-kicker">Machine Learning · Vision</span>
+            <h3 class="project-card-title">Document AI</h3>
+            <p class="project-card-desc">Spots document sections with TensorFlow, saves text in ChromaDB, and lets you ask questions offline with a local LLM.</p>
+            <div class="project-card-tags">
               <span class="tag">TensorFlow</span>
               <span class="tag">Local LLM</span>
               <span class="tag">ChromaDB</span>
               <span class="tag">Python</span>
             </div>
-            <div class="catalog-card-actions">
-              <a href="projects/document-ai.html" class="catalog-btn catalog-btn-primary">Case Study →</a>
-              <a href="https://github.com/Yash-lab01/Document_AI" target="_blank" rel="noopener" class="catalog-btn catalog-btn-ghost">GitHub ↗</a>
+            <div class="project-card-links">
+              <a href="projects/document-ai.html" class="card-link card-link-primary">Read more →</a>
+              <a href="https://github.com/Yash-lab01/Document_AI" target="_blank" rel="noopener" class="card-link card-link-ghost">Code ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Project: Movie Recommendation Engine -->
-        <div class="catalog-card" data-category="machine-learning">
-          <div class="catalog-card-thumbnail">
-            <span class="catalog-card-placeholder">TF-IDF Vector Space Ranking</span>
-          </div>
-          <div class="catalog-card-body">
-            <span class="catalog-card-category">NLP & INFORMATION RETRIEVAL</span>
-            <h3 class="catalog-card-title">Recommendation Engine</h3>
-            <p class="catalog-card-desc">Content-based recommendation engine utilizing TF-IDF vector space modeling and cosine similarity matrices to generate real-time Top-N film recommendations.</p>
-            <ul class="catalog-specs-list">
-              <li>Feature extraction across genres, cast, crew, and synopsis</li>
-              <li>Real-time Top-N cosine similarity matching</li>
-              <li>Flask backend integrated with responsive UI</li>
-            </ul>
-            <div class="catalog-card-tags">
+        <!-- Movie Recommendation Engine -->
+        <article class="project-card" data-category="machine-learning">
+          <div class="project-card-body">
+            <span class="project-card-kicker">Machine Learning · NLP</span>
+            <h3 class="project-card-title">Movie Recommender</h3>
+            <p class="project-card-desc">A simple Flask web app that suggests similar movies by comparing genres, cast, crew, and plot text using TF-IDF and cosine similarity.</p>
+            <div class="project-card-tags">
               <span class="tag">TF-IDF</span>
               <span class="tag">Cosine Sim</span>
               <span class="tag">Flask</span>
               <span class="tag">Pandas</span>
             </div>
-            <div class="catalog-card-actions">
-              <a href="https://github.com/Yash-lab01/MovieRecommendationSite" target="_blank" rel="noopener" class="catalog-btn catalog-btn-primary">Source Code ↗</a>
+            <div class="project-card-links">
+              <a href="https://github.com/Yash-lab01/MovieRecommendationSite" target="_blank" rel="noopener" class="card-link card-link-primary">View code ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Project: Sales Performance Dashboard -->
-        <div class="catalog-card" data-category="data-analytics">
-          <div class="catalog-card-thumbnail">
-            <img src="assets/images/sales.png" alt="Sales Performance Dashboard Screenshot">
+        <!-- Sales Performance Dashboard -->
+        <article class="project-card" data-category="data-analytics">
+          <div class="project-card-media">
+            <img src="assets/images/sales.png" alt="Sales Performance Dashboard screenshot">
           </div>
-          <div class="catalog-card-body">
-            <span class="catalog-card-category">POWER BI · STAR SCHEMA DATA MODEL</span>
-            <h3 class="catalog-card-title">Sales Performance Model</h3>
-            <p class="catalog-card-desc">Enterprise Power BI analytics dashboard built on a normalized Star Schema data model, utilizing complex DAX time-intelligence calculations (MoM, YoY) to analyze margins and regional sales trends.</p>
-            <ul class="catalog-specs-list">
-              <li>Complex DAX time-intelligence metrics (MoM, YoY)</li>
-              <li>Dynamic parameter drill-downs & customer segmentation</li>
-              <li>Star Schema data model with automated SQL transformations</li>
-            </ul>
-            <div class="catalog-card-tags">
+          <div class="project-card-body">
+            <span class="project-card-kicker">Data &amp; BI · Power BI</span>
+            <h3 class="project-card-title">Sales Dashboard</h3>
+            <p class="project-card-desc">An interactive Power BI report tracking margins, regions, and month-over-month growth on a clean Star Schema model with SQL and DAX.</p>
+            <div class="project-card-tags">
               <span class="tag">Power BI</span>
               <span class="tag">DAX</span>
               <span class="tag">SQL</span>
-              <span class="tag">Data Modeling</span>
             </div>
-            <div class="catalog-card-actions">
-              <a href="https://github.com/Yash-lab01/sales_analysis_dashboard" target="_blank" rel="noopener" class="catalog-btn catalog-btn-primary">Source Code ↗</a>
+            <div class="project-card-links">
+              <a href="https://github.com/Yash-lab01/sales_analysis_dashboard" target="_blank" rel="noopener" class="card-link card-link-primary">View code ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <!-- Project: Olympics Historical Analysis -->
-        <div class="catalog-card" data-category="data-analytics">
-          <div class="catalog-card-thumbnail">
-            <img src="assets/images/olympics.png" alt="Olympics Analysis Dashboard Screenshot">
+        <!-- Olympics Historical Analysis -->
+        <article class="project-card" data-category="data-analytics">
+          <div class="project-card-media">
+            <img src="assets/images/olympics.png" alt="Olympics Historical Analysis dashboard screenshot">
           </div>
-          <div class="catalog-card-body">
-            <span class="catalog-card-category">HISTORICAL ANALYSIS (1896–2016)</span>
-            <h3 class="catalog-card-title">Olympics Historical Model</h3>
-            <p class="catalog-card-desc">Interactive historical data analytics model analyzing 120 years of Olympic Games data, utilizing multi-dimensional DAX metrics to track athlete demographics and country performance trends.</p>
-            <ul class="catalog-specs-list">
-              <li>Country medal tallies & sport-wise performance trends</li>
-              <li>Gender distribution & athlete demographic shifts</li>
-              <li>Filterable by edition, country, and event type</li>
-            </ul>
-            <div class="catalog-card-tags">
+          <div class="project-card-body">
+            <span class="project-card-kicker">Data &amp; BI · 1896–2016</span>
+            <h3 class="project-card-title">Olympics Analysis</h3>
+            <p class="project-card-desc">Explores 120 years of Olympic Games data — country medal counts, changing demographics, and sport trends — filterable by year and event.</p>
+            <div class="project-card-tags">
               <span class="tag">Power BI</span>
               <span class="tag">Excel</span>
               <span class="tag">DAX</span>
               <span class="tag">Pandas</span>
             </div>
-            <div class="catalog-card-actions">
-              <a href="https://github.com/Yash-lab01/Olympics_analysis_dashboard" target="_blank" rel="noopener" class="catalog-btn catalog-btn-primary">Source Code ↗</a>
+            <div class="project-card-links">
+              <a href="https://github.com/Yash-lab01/Olympics_analysis_dashboard" target="_blank" rel="noopener" class="card-link card-link-primary">View code ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW I WORK ========== -->
+  <section class="approach-section" id="approach">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">How I Work</span>
+        <h2 class="section-title">Three habits I stick to</h2>
+      </div>
+
+      <div class="approach-grid">
+        <div class="approach-card">
+          <span class="approach-num">01</span>
+          <h3>Split big tasks into small steps</h3>
+          <p>One giant prompt usually drifts and makes silly mistakes. I break work into small steps and let plain Python handle math, dates, and sorting.</p>
+        </div>
+
+        <div class="approach-card">
+          <span class="approach-num">02</span>
+          <h3>Pick the right model for the job</h3>
+          <p>Not every task needs a huge paid model. Fast local models and simple rules handle the easy stuff, saving big cloud models for harder thinking.</p>
+        </div>
+
+        <div class="approach-card">
+          <span class="approach-num">03</span>
+          <h3>Make answers easy to check</h3>
+          <p>An AI answer is only useful if you can trust it. Whenever I build search or chat apps, I link answers back to the exact source text or data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT & TOOLS ========== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-copy">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title">A bit about who I am</h2>
+          <p>
+            I'm Yash, an AI/ML engineer and data builder based in Pune, India. Most of my projects start from simple frustrations — a travel planner that sends you in circles, or a PDF chat tool that skips tables and makes up quotes.
+          </p>
+          <p>
+            I like building end to end: cleaning the data, wiring up the models, writing the backend API, and putting a clean interface on top so anyone can try it. Everything I build here is open source on GitHub.
+          </p>
+          <div class="about-facts">
+            <span class="about-fact">📍 Pune, India</span>
+            <span class="about-fact">🏆 3 hackathon projects</span>
+            <span class="about-fact">📂 11 open-source builds</span>
+          </div>
+        </div>
+
+        <div class="tools-panel">
+          <div>
+            <span class="tool-group-label">AI &amp; Agents</span>
+            <div class="tool-pills">
+              <span class="tool-pill">LangGraph</span>
+              <span class="tool-pill">LangChain</span>
+              <span class="tool-pill">Google ADK</span>
+              <span class="tool-pill">FastMCP</span>
+              <span class="tool-pill">Pydantic</span>
+            </div>
+          </div>
+          <div>
+            <span class="tool-group-label">Models</span>
+            <div class="tool-pills">
+              <span class="tool-pill">Ollama</span>
+              <span class="tool-pill">Groq</span>
+              <span class="tool-pill">Gemini</span>
+              <span class="tool-pill">Fireworks AI</span>
+              <span class="tool-pill">LoRA / Unsloth</span>
+              <span class="tool-pill">PyTorch</span>
+            </div>
+          </div>
+          <div>
+            <span class="tool-group-label">Search &amp; Data</span>
+            <div class="tool-pills">
+              <span class="tool-pill">ChromaDB</span>
+              <span class="tool-pill">Qdrant</span>
+              <span class="tool-pill">PostgreSQL</span>
+              <span class="tool-pill">SQL</span>
+              <span class="tool-pill">Power BI &amp; DAX</span>
+              <span class="tool-pill">Pandas</span>
+            </div>
+          </div>
+          <div>
+            <span class="tool-group-label">Backend &amp; Web</span>
+            <div class="tool-pills">
+              <span class="tool-pill">Python</span>
+              <span class="tool-pill">FastAPI</span>
+              <span class="tool-pill">Celery &amp; Redis</span>
+              <span class="tool-pill">Next.js</span>
+              <span class="tool-pill">Docker</span>
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ========== SECTION 5: TECHNICAL TOOLKIT ========== -->
-  <section class="toolkit-section" id="toolkit">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Technical Inventory</span>
-        <h2 class="section-title">Verified Tools & Dependencies</h2>
-        <p class="section-subtitle">Every item listed here represents technologies used across the production codebases above.</p>
-      </div>
-
-      <div class="toolkit-grid">
-        <div class="toolkit-col">
-          <div class="toolkit-title">Orchestration & Protocols</div>
-          <div class="toolkit-list">
-            <div class="toolkit-item"><span>FastMCP</span> <span class="context">Model Context Protocol</span></div>
-            <div class="toolkit-item"><span>LangGraph</span> <span class="context">Cyclic Graphs</span></div>
-            <div class="toolkit-item"><span>LangChain</span> <span class="context">Chains & Tools</span></div>
-            <div class="toolkit-item"><span>Google ADK</span> <span class="context">GenAI Agent Kit</span></div>
-            <div class="toolkit-item"><span>Pydantic v2</span> <span class="context">Data Contracts</span></div>
-          </div>
-        </div>
-
-        <div class="toolkit-col">
-          <div class="toolkit-title">Inference & LLMs</div>
-          <div class="toolkit-list">
-            <div class="toolkit-item"><span>Ollama</span> <span class="context">Local GGUF</span></div>
-            <div class="toolkit-item"><span>Groq Cloud</span> <span class="context">Sub-second 70B</span></div>
-            <div class="toolkit-item"><span>Gemini 3.5 / 2.5</span> <span class="context">Google AI Studio</span></div>
-            <div class="toolkit-item"><span>LiteLLM & Fireworks</span> <span class="context">Gateway & Voting</span></div>
-            <div class="toolkit-item"><span>LoRA (Unsloth)</span> <span class="context">Llama 3.2 Fine-tune</span></div>
-          </div>
-        </div>
-
-        <div class="toolkit-col">
-          <div class="toolkit-title">Vector Stores & Search</div>
-          <div class="toolkit-list">
-            <div class="toolkit-item"><span>ChromaDB</span> <span class="context">Embedded v7</span></div>
-            <div class="toolkit-item"><span>Qdrant</span> <span class="context">Dense Retrieval</span></div>
-            <div class="toolkit-item"><span>Tavily API</span> <span class="context">Web Search</span></div>
-            <div class="toolkit-item"><span>Reddit API</span> <span class="context">Public Sentiment</span></div>
-            <div class="toolkit-item"><span>PyTorch BERTScore</span> <span class="context">Dense Semantic Eval</span></div>
-          </div>
-        </div>
-
-        <div class="toolkit-col">
-          <div class="toolkit-title">Data & Engineering</div>
-          <div class="toolkit-list">
-            <div class="toolkit-item"><span>PostgreSQL & AsyncPG</span> <span class="context">Async SQLAlchemy 2.0</span></div>
-            <div class="toolkit-item"><span>Celery & Redis</span> <span class="context">Distributed Queues</span></div>
-            <div class="toolkit-item"><span>Power BI & DAX</span> <span class="context">Star Schema</span></div>
-            <div class="toolkit-item"><span>FastAPI</span> <span class="context">Async + WebSockets</span></div>
-            <div class="toolkit-item"><span>Next.js 15</span> <span class="context">App Router</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== SECTION 6: CONTACT ========== -->
+  <!-- ========== CONTACT ========== -->
   <section class="contact-section" id="contact">
     <div class="container">
-      <div class="contact-box">
-        <span class="section-label">Direct Communication</span>
-        <h2 class="contact-title">Let's Discuss Systems & Roles</h2>
+      <div class="contact-card">
+        <span class="section-label">Say Hello</span>
+        <h2 class="contact-title">Let's work together</h2>
         <p class="contact-text">
-          I am actively evaluating roles in <strong>AI/ML Engineering</strong>, <strong>Multi-Agent System Architecture</strong>, and <strong>Data Engineering</strong>. If you value deterministic execution, latency benchmarks, and verified code over empty buzzwords, feel free to reach out directly.
+          I'm open to AI/ML engineering and data roles. If you're hiring or just want to chat about one of my projects, feel free to reach out.
         </p>
         <div class="contact-links">
-          <a href="mailto:yashpbhawar2003@gmail.com" class="contact-link-item">
-            <span>✉️</span>
-            <span>yashpbhawar2003@gmail.com</span>
-          </a>
-          <a href="https://www.linkedin.com/in/yash-bhawar-77b5752b7/" target="_blank" rel="noopener" class="contact-link-item">
-            <span>💼</span>
-            <span>LinkedIn Profile ↗</span>
-          </a>
-          <a href="https://github.com/Yash-lab01" target="_blank" rel="noopener" class="contact-link-item">
-            <span>🐙</span>
-            <span>GitHub (Yash-lab01) ↗</span>
-          </a>
+          <button class="btn btn-primary" type="button" data-copy-email="yashpbhawar2003@gmail.com">Copy email</button>
+          <a href="mailto:yashpbhawar2003@gmail.com" class="btn btn-secondary">Send email ↗</a>
+          <a href="https://www.linkedin.com/in/yash-bhawar-77b5752b7/" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>
+          <a href="https://github.com/Yash-lab01" target="_blank" rel="noopener" class="btn btn-secondary">GitHub ↗</a>
         </div>
+        <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
       </div>
     </div>
   </section>
@@ -805,12 +620,12 @@ hidden_gem_score = clamp(
   <!-- ========== FOOTER ========== -->
   <footer class="footer">
     <div class="container">
-      <span>Yash Bhawar · AI/ML Engineer & Systems Builder</span>
-      <span>Engineered with HTML, Vanilla CSS & Clean JavaScript</span>
+      <span>Yash Bhawar · Made with plain HTML, CSS &amp; JavaScript</span>
+      <span><a href="https://github.com/Yash-lab01" target="_blank" rel="noopener">github.com/Yash-lab01</a></span>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=4.1"></script>
   <!-- Vercel Web Analytics -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };

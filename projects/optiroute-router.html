@@ -6,28 +6,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OptiRoute — Remote-First AI Accuracy Router (AMD Hackathon) — Yash Bhawar</title>
   <meta name="description"
-    content="An intelligent AI routing agent built for AMD Developer Hackathon Act II, featuring TF-IDF classification, Tier-0 deterministic Python solvers, Fireworks AI remote LLMs, and local quantized Qwen 1.5B GGUF fallback.">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/project-detail.css">
+    content="An smart AI model router built for AMD Developer Hackathon Act II, featuring TF-IDF classification, Tier-0 plain Python solvers, Fireworks AI remote LLMs, and local quantized Qwen 1.5B GGUF fallback.">
+  <link rel="stylesheet" href="../css/style.css?v=4.0">
+  <link rel="stylesheet" href="../css/project-detail.css?v=4.0">
 </head>
 
 <body>
 
+  <!-- Warm paper interactive background -->
+  <canvas id="bgCanvas"></canvas>
+
   <!-- ========== NAVBAR ========== -->
   <nav class="navbar scrolled" id="navbar">
     <div class="container">
-      <a href="../index.html" class="nav-logo">YB.</a>
+      <div class="nav-brand">
+        <a href="../index.html" class="nav-logo">Yash Bhawar</a>
+        <span class="nav-role-badge">AI &amp; Data</span>
+      </div>
       <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html#work">Selected Work</a></li>
+        <li><a href="../index.html#projects">More Projects</a></li>
+        <li><a href="../index.html#approach">How I Work</a></li>
         <li><a href="../index.html#about">About</a></li>
-        <li><a href="../index.html#data-analytics">Analytics</a></li>
-        <li><a href="../index.html#machine-learning">ML</a></li>
-        <li><a href="../index.html#ai-llm">AI & LLM</a></li>
         <li><a href="../index.html#contact">Contact</a></li>
       </ul>
-      <div class="hamburger" id="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
+      <div class="nav-actions">
+        <button class="companion-toggle" id="companionToggle" type="button" title="Toggle paper bird cursor companion">Bird: On</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </nav>
@@ -35,9 +44,9 @@
   <!-- ========== PROJECT HERO ========== -->
   <section class="project-hero">
     <div class="container">
-      <a href="../index.html#ai-llm" class="back-link">← Back to Projects</a>
+      <a href="../index.html#projects" class="back-link">← Back to Projects</a>
       <div class="project-hero-content">
-        <span class="section-label">AI & LLM Project · AMD Developer Hackathon</span>
+        <span class="section-label">AI Project · AMD Developer Hackathon</span>
         <h1 class="project-detail-title">OptiRoute — AI Accuracy Router</h1>
         <p class="project-detail-tagline">
           A hybrid accuracy and token routing system built for the AMD Developer Hackathon (Act II — Track 1). It evaluates queries, executes deterministic Python AST and SymPy solvers first (at 0 token cost), and routes complex reasoning tasks to cloud LLMs with self-consistency voting and local fallback.
@@ -82,9 +91,9 @@
           </p>
         </div>
         <div class="content-block">
-          <h2 class="detail-section-title">🎯 The Solution</h2>
+          <h2 class="detail-section-title">🎯 What I built</h2>
           <p>
-            <strong>OptiRoute</strong> introduces a <strong>tier-based hybrid routing architecture</strong>. It utilizes sub-millisecond TF-IDF classification, executes zero-token Python solvers (math, AST code parsing), routes complex queries to remote models (Fireworks AI) with Chain-of-Thought voting, and falls back to a local quantized Qwen 1.5B GGUF model for offline resilience.
+            <strong>OptiRoute</strong> introduces a <strong>tiered routing setup</strong>. It uses very fast TF-IDF sorting, executes zero-token Python solvers (math, AST code parsing), routes complex queries to remote models (Fireworks AI) with Chain-of-Thought voting, and falls back to a local quantized Qwen 1.5B GGUF model for offline fallback.
           </p>
         </div>
       </div>
@@ -104,7 +113,7 @@
         <div class="feature-card">
           <span class="feature-icon">🎯</span>
           <h3>TF-IDF Domain Classifier</h3>
-          <p>Ultra-lightweight domain classifier (< 10MB model weight) that accurately categorizes incoming prompts into 8 specialized domain types.</p>
+          <p>Small domain classifier (< 10MB model weight) that accurately categorizes incoming prompts into 8 specialized domain types.</p>
         </div>
         <div class="feature-card">
           <span class="feature-icon">🪤</span>
@@ -221,7 +230,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js"></script>
+  <script src="../js/main.js?v=4.0"></script>
   <!-- Vercel Web Analytics -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };

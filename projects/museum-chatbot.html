@@ -7,27 +7,36 @@
   <title>Museum Booking Chatbot — Yash Bhawar</title>
   <meta name="description"
     content="An intelligent conversational agent for museum discovery and ticket booking, powered by LangGraph, Ollama, and fuzzy-matching search.">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/project-detail.css">
+  <link rel="stylesheet" href="../css/style.css?v=4.0">
+  <link rel="stylesheet" href="../css/project-detail.css?v=4.0">
 </head>
 
 <body>
 
+  <!-- Warm paper interactive background -->
+  <canvas id="bgCanvas"></canvas>
+
   <!-- ========== NAVBAR ========== -->
   <nav class="navbar scrolled" id="navbar">
     <div class="container">
-      <a href="../index.html" class="nav-logo">YB.</a>
+      <div class="nav-brand">
+        <a href="../index.html" class="nav-logo">Yash Bhawar</a>
+        <span class="nav-role-badge">AI &amp; Data</span>
+      </div>
       <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html#work">Selected Work</a></li>
+        <li><a href="../index.html#projects">More Projects</a></li>
+        <li><a href="../index.html#approach">How I Work</a></li>
         <li><a href="../index.html#about">About</a></li>
-        <li><a href="../index.html#data-analytics">Analytics</a></li>
-        <li><a href="../index.html#machine-learning">ML</a></li>
-        <li><a href="../index.html#ai-llm">AI & LLM</a></li>
         <li><a href="../index.html#contact">Contact</a></li>
       </ul>
-      <div class="hamburger" id="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
+      <div class="nav-actions">
+        <button class="companion-toggle" id="companionToggle" type="button" title="Toggle paper bird cursor companion">Bird: On</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </nav>
@@ -35,9 +44,9 @@
   <!-- ========== PROJECT HERO ========== -->
   <section class="project-hero">
     <div class="container">
-      <a href="../index.html#ai-llm" class="back-link">← Back to Projects</a>
+      <a href="../index.html#projects" class="back-link">← Back to Projects</a>
       <div class="project-hero-content">
-        <span class="section-label">AI & LLM Project</span>
+        <span class="section-label">AI Project</span>
         <h1 class="project-detail-title">Museum Booking Chatbot</h1>
         <p class="project-detail-tagline">
           Stateful LangGraph ReAct agent powered by local Ollama (<code>qwen2.5</code>) and MySQL. Enables natural language museum discovery, typo-tolerant fuzzy search, and transactional ticket booking with persistent session checkpointing.
@@ -94,13 +103,13 @@
       <div class="container">
         <div class="content-grid">
           <div class="content-block">
-            <h2 class="detail-section-title">💡 The Problem</h2>
+            <h2 class="detail-section-title">💡 What was broken</h2>
             <p>
               Visitors planning trips to cultural landmarks and museums in India encounter scattered, outdated information across dozens of fragmented websites with no central booking interface. At the same time, museum administrations lack affordable, round-the-clock digital support to answer visitor inquiries, handle ticketing peaks, and verify accessibility accommodations.
             </p>
           </div>
           <div class="content-block">
-            <h2 class="detail-section-title">🎯 The Solution</h2>
+            <h2 class="detail-section-title">🎯 What I built</h2>
             <p>
               A <strong>conversational AI booking agent</strong> orchestrated by a stateful LangGraph ReAct state machine. Visitors query museums conversationally using typo-tolerant fuzzy matching (<code>difflib</code>), receive detailed operating hours and pricing, and execute transactional ticket reservations stored in a persistent MySQL database with LangGraph <code>MemorySaver</code> context checkpointing.
             </p>
@@ -521,7 +530,7 @@
         initCarousel('carousel-goa');
       });
     </script>
-    <script src="../js/main.js"></script>
+    <script src="../js/main.js?v=4.0"></script>
     <!-- Vercel Web Analytics -->
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
